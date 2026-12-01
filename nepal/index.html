@@ -122,7 +122,7 @@
 <header class="hero">
   <span class="eyebrow urgent">Nepal Flood Relief &middot; Trishuli Valley &middot; August 2026</span>
   <h1>The Trishuli valley needs help.</h1>
-  <p class="lead">On August 26, a glacial collapse sent a flood down the Trishuli through Rasuwa and Nuwakot. More than a thousand people have lost their lives, and thousands more are missing. These are the villages Nuwa Estate&rsquo;s coffee comes from, and the families our partners have known by name since 2007.</p>
+  <p class="lead">On August 26, a glacial collapse sent a flood down the Trishuli through Rasuwa and Nuwakot. More than 1,450 people have lost their lives, and more than 5,200 are still missing. These are the villages Nuwa Estate&rsquo;s coffee comes from, and the families our partners have known by name since 2007.</p>
   <p class="sub">Your gift goes to relief and rebuilding grants through partners already on the ground.</p>
   <div class="give-btns">
     <a class="btn" href="https://donate.stripe.com/9B66oG6gs74ugKW6ZS1Fe08" data-amount="100">Give $100</a>
@@ -132,11 +132,6 @@
     <a class="btn alt" href="https://donate.stripe.com/4gM3cu9sE0G67ambg81Fe00">Any amount</a>
   </div>
   <p class="trust">Planet 5 has committed a portion of Guardian Program revenue to help support the Foundation&rsquo;s operating costs, so more of your gift goes to the valley. Secure checkout by Stripe; card, Apple Pay, and Google Pay. For gifts by check or wire, <a href="mailto:give@mountainpreservation.org?subject=Nepal%20Flood%20Recovery%20Fund%20gift">email us</a>.</p>
-  <div class="raised" id="mpf-raised">
-    <div class="line"><b id="mpf-amt">$0</b><span id="mpf-goal">toward $25,000</span></div>
-    <div class="track"><div class="fill" id="mpf-fill"></div></div>
-    <div class="meta" id="mpf-meta"></div>
-  </div>
 </header>
 
 <figure class="band">
@@ -184,8 +179,8 @@
   <div class="wrap">
     <div class="stats">
       <div class="stat"><div class="num">Aug 26</div><div class="what">a glacial collapse sent the flood down the Trishuli through Rasuwa and Nuwakot</div></div>
-      <div class="stat"><div class="num">1,350+</div><div class="what">lives lost, with thousands still missing across eight districts</div></div>
-      <div class="stat"><div class="num">195+</div><div class="what">lives lost in Nuwakot, the district Nuwa Estate&rsquo;s coffee comes from, with more than 2,300 still missing there</div></div>
+      <div class="stat"><div class="num">1,450+</div><div class="what">lives lost, with more than 5,200 people still missing, in the November count from Nepal&rsquo;s disaster authority</div></div>
+      <div class="stat"><div class="num">195+</div><div class="what">lives lost in Nuwakot, the district Nuwa Estate&rsquo;s coffee comes from, in the last district count in early September, with more than 2,300 reported missing there</div></div>
     </div>
   </div>
 </section>
@@ -211,9 +206,9 @@
 <section>
   <div class="wrap narrow">
     <span class="eyebrow">October</span>
-    <h2>In October, we will be there ourselves.</h2>
-    <p class="lead">Our team will be in Nepal alongside Nuwa Estate, the Nepal Green Tara Foundation and other local partners. We&rsquo;ll visit the farm, fly over the flood-affected areas, meet with families and partners, and listen to what these communities need next.</p>
-    <p>We&rsquo;ll bring home the stories of the people, the photographs, the progress and the work still ahead.</p>
+    <h2>In October, we saw it from the air.</h2>
+    <p class="lead">On October 11 our team flew over the flood zone. It is five minutes by helicopter from the hillside where Nuwa Estate&rsquo;s coffee grows. Our pilot was one of the first on the scene on August 26. He flew rescues that day and, later, the recoveries, dozens of them.</p>
+    <p>From the air the damage is plain: small villages and homes gone, and a water line far up the valley walls. We brought home the photographs and the footage, and we will keep sharing what we saw and what these communities need next.</p>
   </div>
 </section>
 
@@ -264,14 +259,6 @@
     var bar=document.getElementById('mpf-bar');
     if(d.match_cents){bar.innerHTML='<b class="match">MATCH ACTIVE</b><span>The first '+f(d.match_cents)+' given is '+(d.match_label||'matched')+'. Your gift counts twice.'+(d.deadline?' Gifts by '+d.deadline+(d.deadline_label?' '+d.deadline_label:' go into the first grant.'):'')+'</span>';}
     else if(d.deadline){bar.innerHTML='<b>FIRST GRANT '+d.deadline.toUpperCase()+'</b><span>Gifts received by '+d.deadline+' '+(d.deadline_label||'go into the first grant to the valley.')+'</span>';}
-    if(d.donors>=5){
-      var box=document.getElementById('mpf-raised');box.style.display='block';
-      document.getElementById('mpf-amt').textContent=f(d.raised_cents)+' raised';
-      document.getElementById('mpf-goal').textContent='toward '+f(d.goal_cents);
-      document.getElementById('mpf-fill').style.width=Math.min(100,Math.round(100*d.raised_cents/d.goal_cents))+'%';
-      document.getElementById('mpf-meta').textContent=d.donors+' people have given so far.';
-      var fo=document.getElementById('mpf-founding');if(fo)fo.style.display='none';
-    }
     if(d.deadline){var tn=document.getElementById('mpf-tiernote');if(tn){tn.innerHTML='<strong style="color:var(--ink)">Gifts received by '+d.deadline+' go into the first grant.</strong> '+tn.innerHTML;}}
     if(d.impact){document.querySelectorAll('[data-amount]').forEach(function(a){var t=d.impact[a.getAttribute('data-amount')];if(t){a.innerHTML=a.textContent+'<small>'+t+'</small>';}});}
   }).catch(function(){});
